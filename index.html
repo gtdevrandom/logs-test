@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Luanti Debug Monitor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Luanti Debug Monitor</h1>
+      <span id="status" class="status offline">● Déconnecté</span>
+    </div>
+    <div class="stats">
+      <span id="lineCount">0 lignes</span>
+      <span id="rate">0/s</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="toolbar">
+      <input id="search" type="search" placeholder="Rechercher dans le debug…">
+      <button id="pause">Pause</button>
+      <button id="clear">Effacer</button>
+      <label class="check"><input id="autoscroll" type="checkbox" checked> Auto-scroll</label>
+    </section>
+    <pre id="log" aria-live="polite"></pre>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
